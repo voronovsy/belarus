@@ -1,69 +1,69 @@
-# Project Documentation
+# Документация проекта
 
-Welcome to the project documentation repository. This collection contains comprehensive guides, architecture documents, implementation instructions, and other resources for our CI/CD system.
+Добро пожаловать в репозиторий документации проекта. Эта коллекция содержит исчерпывающие руководства, архитектурные документы, инструкции по реализации и другие ресурсы для нашей системы CI/CD.
 
-## Table of Contents
+## Содержание
 
-- [Overview](#overview)
-- [Architecture](#architecture)
-- [CI/CD Implementation](#cicd-implementation)
-- [Security Requirements](#security-requirements)
-- [Deployment Process](#deployment-process)
-- [GitFlow Integration](#gitflow-integration)
-- [Monitoring and Logging](#monitoring-and-logging)
-- [Training Materials](#training-materials)
+- [Обзор](#обзор)
+- [Архитектура](#архитектура)
+- [Реализация CI/CD](#реализация-cicd)
+- [Требования к безопасности](#требования-к-безопасности)
+- [Процесс развертывания](#процесс-развертывания)
+- [Интеграция с GitFlow](#интеграция-с-gitflow)
+- [Мониторинг и логирование](#мониторинг-и-логирование)
+- [Обучающие материалы](#обучающие-материалы)
 
-## Overview
+## Обзор
 
-This repository contains documentation related to our CI/CD pipeline implementation, including architectural decisions, setup procedures, automation scripts, and security considerations.
+Этот репозиторий содержит документацию, связанную с реализацией нашего конвейера CI/CD, включая архитектурные решения, процедуры настройки, скрипты автоматизации и соображения безопасности.
 
-## Architecture
+## Архитектура
 
-For detailed architectural information, please refer to:
-- [Architecture Document](./architecture.md)
-- [CI/CD Architecture Diagram](./cicd_architecture_diagram.md)
+Подробную архитектурную информацию можно найти в следующих документах:
+- [Архитектурный документ](./architecture.md)
+- [Диаграмма архитектуры CI/CD](./cicd_architecture_diagram.md)
 
-## CI/CD Implementation
+## Реализация CI/CD
 
-Implementation resources include:
-- [CI/CD Setup Guide](./cicd_setup_guide.md)
-- [CI/CD Automation Scripts Documentation](./cicd_automation_scripts.md)
-- [CI/CD Implementation Guide](./cicd_implementation_guide.md)
-- [Vault Integration Guide](./cicd_vault_integration.md)
+Ресурсы для реализации включают:
+- [Руководство по настройке CI/CD](./cicd_setup_guide.md)
+- [Документация по скриптам автоматизации CI/CD](./cicd_automation_scripts.md)
+- [Руководство по реализации CI/CD](./cicd_implementation_guide.md)
+- [Руководство по интеграции с Vault](./cicd_vault_integration.md)
 
-## Security Requirements
+## Требования к безопасности
 
-Security considerations and requirements are documented in:
-- [CI/CD Security Requirements](./cicd_security_requirements.md)
+Вопросы безопасности и требования документированы в:
+- [Требования к безопасности CI/CD](./cicd_security_requirements.md)
 
-## Deployment Process
+## Процесс развертывания
 
-Details about our deployment process can be found in:
-- [Deployment Process Document](./deployment_process.md)
+Подробности о нашем процессе развертывания можно найти в:
+- [Документ процесса развертывания](./deployment_process.md)
 
-## GitFlow Integration
+## Интеграция с GitFlow
 
-Information about how our CI/CD system integrates with GitFlow:
-- [GitFlow Integration Guide](./gitflow_integration.md)
+Информация о том, как наша система CI/CD интегрируется с GitFlow:
+- [Руководство по интеграции GitFlow](./gitflow_integration.md)
 
-## Monitoring and Logging
+## Мониторинг и логирование
 
-Our approach to monitoring and logging is described in:
-- [CI/CD Monitoring and Logging](./cicd_monitoring_logging.md)
+Наш подход к мониторингу и логированию описан в:
+- [Мониторинг и логирование CI/CD](./cicd_monitoring_logging.md)
 
-## Training Materials
+## Обучающие материалы
 
-Resources for team training and onboarding:
-- [CI/CD Training Materials](./cicd_training_materials.md)
+Ресурсы для обучения команды и адаптации:
+- [Обучающие материалы CI/CD](./cicd_training_materials.md)
 
-## Getting Started
+## Начало работы
 
-To get started with implementing or understanding our CI/CD system, we recommend beginning with the [Architecture Document](./architecture.md) and [Setup Guide](./cicd_setup_guide.md).
+Чтобы начать реализацию или понимание нашей системы CI/CD, мы рекомендуем начать с [Архитектурного документа](./architecture.md) и [Руководства по установке](./cicd_setup_guide.md).
 
-## Contributing
+## Вклад в развитие
 
-Please feel free to contribute to these documents by submitting pull requests or reporting issues.
+Пожалуйста, не стесняйтесь вносить свой вклад в эти документы, отправляя запросы на вытягивание или сообщая об ошибках.
 
-## License
+## Лицензия
 
-[Add license information as appropriate for your project]
+[Добавьте информацию о лицензии в соответствии с требованиями вашего проекта]
